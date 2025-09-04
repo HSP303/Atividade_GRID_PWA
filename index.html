@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>PH Burger</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <meta name="description" content="Website responsivo com Grid CSS + PWA (manifesto + service worker)" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">PH<span>_Burger</span></a>
+
+      <button class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Abrir menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav id="nav" class="site-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#categorias">Categorias</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio" class="container">
+    <section class="hero">
+      <h1>PH Burger</h1>
+      <p>Exemplo baseado no layout do Figma e implementado com <strong>Grid CSS</strong>.</p>
+    </section>
+
+    <section id="categorias" class="catalog-grid" aria-label="Lista de produtos">
+      <!-- 8 cards de exemplo – substitua por seu conteúdo real -->
+      <article class="card">
+        <img src="./assets/images/ham2.png" alt="Produto 1" loading="lazy">
+        <div class="card-body">
+          <h2>Produto 1</h2>
+          <p>Clássico com carne suculenta, queijo, alface e tomate. Bem saboroso.</p>
+          <button class="btn">Ver detalhes</button>
+        </div>
+      </article>
+      <article class="card">
+        <img src="./assets/images/ham3.png" alt="Produto 2" loading="lazy">
+        <div class="card-body">
+          <h2>Produto 2</h2>
+          <p>Cheddar duplo com bacon crocante e pão macio. Combinação perfeita.</p>
+          <button class="btn">Ver detalhes</button>
+        </div>
+      </article>
+      <article class="card">
+        <img src="./assets/images/ham4.png" alt="Produto 3" loading="lazy">
+        <div class="card-body">
+          <h2>Produto 3</h2>
+          <p>X-Salada com maionese da casa e picles. Frescor a cada mordida.</p>
+          <button class="btn">Ver detalhes</button>
+        </div>
+      </article>
+      <article class="card">
+        <img src="./assets/images/ham5.png" alt="Produto 4" loading="lazy">
+        <div class="card-body">
+          <h2>Produto 4</h2>
+          <p>Smash burger grelhado na chapa com queijo. Casquinha crocante por fora.</p>
+          <button class="btn">Ver detalhes</button>
+        </div>
+      </article>
+      <article class="card">
+        <img src="./assets/images/ham6.png" alt="Produto 5" loading="lazy">
+        <div class="card-body">
+          <h2>Produto 5</h2>
+          <p>Frango crocante com maionese e alface. Leve e muito gostoso.</p>
+          <button class="btn">Ver detalhes</button>
+        </div>
+      </article>
+      <article class="card">
+        <img src="./assets/images/ham7.png" alt="Produto 6" loading="lazy">
+        <div class="card-body">
+          <h2>Produto 6</h2>
+          <p>Barbecue com bacon, cebola crispy e cheddar. Doce e defumado.</p>
+          <button class="btn">Ver detalhes</button>
+        </div>
+      </article>
+      <article class="card">
+        <img src="./assets/images/ham2.png" alt="Produto 7" loading="lazy">
+        <div class="card-body">
+          <h2>Produto 7</h2>
+          <p>Vegetariano de grão-de-bico com queijo e tomate. Rico em sabor.</p>
+          <button class="btn">Ver detalhes</button>
+        </div>
+      </article>
+      <article class="card">
+        <img src="./assets/images/ham3.png" alt="Produto 8" loading="lazy">
+        <div class="card-body">
+          <h2>Produto 8</h2>
+          <p>Picante com jalapeño, queijo e molho especial. Ardência na medida.</p>
+          <button class="btn">Ver detalhes</button>
+        </div>
+      </article>
+    </section>
+
+    <section id="sobre" class="about">
+      <h2>Sobre</h2>
+      <p>Na PH Burger, fazemos hambúrgueres suculentos com ingredientes frescos, pão macio e carnes grelhadas na chapa. Do clássico X-Salada ao Cheddar Bacon, passando por opções de frango e vegetariano, tudo é preparado na hora para você. Nosso site é leve e responsivo — adicione ao celular e peça quando quiser.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> PH Burger — Feito para a atividade de Responsivo + PWA.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
